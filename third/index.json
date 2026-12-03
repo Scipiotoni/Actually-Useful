@@ -44,6 +44,20 @@
       "createdAt": "2026-11-18T11:48:38.253Z",
       "updatedAt": "2026-11-18T13:01:09.970Z",
       "version": 5
+    },
+    {
+      "slug": "hello-actually-useful-2",
+      "name": "Hello, Actually Useful",
+      "entry": "index.html",
+      "files": [
+        "index.html",
+        "about.html",
+        "styles.css",
+        "app.js"
+      ],
+      "createdAt": "2026-12-03T07:28:04.751Z",
+      "updatedAt": "2026-12-03T07:28:04.751Z",
+      "version": 1
     }
   ]
 }
